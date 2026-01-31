@@ -1,0 +1,85 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+seg-sam2/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# SAM2 checkpoints (large files - download separately)
+sam2/checkpoints/
+*.pt
+*.pth
+
+# Output directories
+frames/
+output/
+outputs/
+output_tracking/
+pilot_output/
+pilot_has_output/
+labelling_export/
+labelling_*/
+*.temp_frames/
+
+# Video files (large)
+*.mov
+*.mp4
+*.avi
+*.mkv
+
+# Generated images
+output_masks.jpg
+debug_mask.jpg
+prompted_output.jpg
+
+# Data
+*.json
+!package.json
+*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Environment variables
+.env
+.env.local
+
+# Claude plans
+.claude/
